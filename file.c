@@ -7,3 +7,5 @@ int main() {
 
     printf("Enter second number: ");
     scanf("%d", &num2);
+
+    sum = num1 + num2;
