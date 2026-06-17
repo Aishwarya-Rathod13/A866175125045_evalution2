@@ -5,3 +5,6 @@ num2 = int(input("Enter the second integer: "))
 
 num=num1+num2
 
+print(num)
+
+
